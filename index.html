@@ -29,6 +29,10 @@
   <meta name="twitter:card" content="summary_large_image" />
   <meta property="og:locale" content="nl_BE" />
 
+  <!-- Hero-foto meteen laden -->
+  <link rel="preload" as="image" type="image/webp" href="hero-bg-960.webp" media="(max-width: 768px)" fetchpriority="high" />
+  <link rel="preload" as="image" type="image/webp" href="hero-bg-1920.webp" media="(min-width: 768.02px)" fetchpriority="high" />
+
   <!-- Leaflet CSS -->
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
 
@@ -189,7 +193,7 @@
 
     /* === HERO === */
     .hero {
-      background: none;
+      background: var(--blue-dark);
       color: var(--white);
       padding: 80px 0 90px;
       position: relative;
@@ -199,8 +203,11 @@
       content: '';
       position: absolute;
       inset: 0;
-      background: url('hero-bg.webp') center center/cover no-repeat;
+      background: url('hero-bg-1920.webp') center center/cover no-repeat;
       z-index: 0;
+    }
+    @media (max-width: 768px) {
+      .hero::before { background-image: url('hero-bg-960.webp'); }
     }
     .hero::after {
       content: '';
@@ -1089,7 +1096,7 @@
       </div>
       <h1>
         Koffiemachine kapot?<br/>
-        <span class="accent">Breng ze binnen</span>, wij herstellen.
+        <span class="accent">Wij herstellen ze</span> in Brugge en Gent.
       </h1>
       <ul class="hero-checks">
         <li>✓ Jura · De'Longhi · Philips · Saeco · Siemens en meer</li>
