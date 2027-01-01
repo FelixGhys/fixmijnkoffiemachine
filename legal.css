@@ -35,6 +35,8 @@ th { background: var(--gray-50); color: var(--blue); }
 .back { margin-top: 40px; font-size: .92rem; }
 .foot { text-align: center; font-size: .8rem; color: var(--gray-600); padding: 24px 20px 32px; border-top: 1px solid var(--gray-200); }
 .foot a { color: var(--gray-600); }
+.foot .matubu-badge { display: block; width: 150px; margin: 0 auto 16px; }
+.foot .matubu-badge img { display: block; width: 100%; height: auto; }
 @media (max-width: 600px) {
   .toc ol { columns: 1; }
   .cta { padding: 8px 12px; font-size: .8rem; }
